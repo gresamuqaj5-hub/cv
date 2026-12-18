@@ -1,86 +1,146 @@
+* {
+    box-sizing: border-box;
+}
 
-        .a4-page {
-            width: 210mm;
-            height: 297mm;
-            margin: 0 auto;
-            background: white;
-            box-shadow: 0 0 5px rgba(0,0,0,0.2);
-            font-family: 'Poppins', sans-serif;
-            color: #343434;
-            padding-left: 30px;
-            padding-right: 30px;
-        }
+body {
+    margin: 0;
+    padding: 20px 0;
+    background: #f0f0f0;
+}
 
-        @page {
-            size: A4;
-            margin: 0;
-        }
+.a4-page {
+    width: 210mm;
+    height: 297mm;
+    margin: 0 auto 20px;
+    padding: 16mm 17mm;
+    overflow: hidden;
+    background: white;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.2);
+    font-family: 'Poppins', sans-serif;
+    font-size: 13.5px;
+    line-height: 1.55;
+    color: #343434;
+}
 
-        h2 {
-            color: #343434;
-             position: relative;
-             top: -9px;
-        }
-        
+a {
+    color: #343434;
+    text-decoration: none;
+}
 
-        h3 {
-            color: #343434;
-        }
+a:hover {
+    text-decoration: underline;
+}
 
-        .role-line {
-            display: flex;
-            justify-content: space-between;
-            align-items: baseline;
-            margin-top: 8px;
-        }
+/* Header */
+.cv-header {
+    text-align: center;
+    padding-bottom: 8px;
+    border-bottom: 1px solid #8a8686;
+}
 
-        .role-line h4 {
-            margin: 0;
-        }
+.cv-header h1 {
+    margin: 0;
+    font-size: 26px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
 
-        .role-org {
-            font-weight: 400;
-            color: #555555;
-        }
+.subtitle {
+    margin-top: 2px;
+    font-size: 14px;
+    color: #555555;
+}
 
-        .role-dates {
-            font-style: italic;
-            color: #555555;
-            font-size: 13px;
-            white-space: nowrap;
-        }
+.contact {
+    margin-top: 4px;
+    font-size: 12px;
+}
 
-        .subtitle {
-            text-align: center;
-            margin-top: -15px;
-            color: #555555;
-            font-size: 15px;
-        }
+/* Sections */
+section {
+    margin-top: 16px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #d6d3d3;
+}
 
-        ul {
-            margin-top: 4px;
-        }
+section:last-child {
+    border-bottom: none;
+}
 
-        li {
-            margin-bottom: 4px;
-        }
+h2 {
+    margin: 0 0 6px;
+    font-size: 16px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+}
 
-        @media print {
-        body {
-            margin: 0;
-            background: none;
-        }
-        .a4-page {
-            box-shadow: none;
-            page-break-after: always;
-            -webkit-print-color-adjust: exact !important;
-            print-color-adjust: exact !important;
-        }
+p {
+    margin: 0;
+}
 
-        .page-1 {
-            -webkit-print-color-adjust: exact !important;
-            print-color-adjust: exact !important;
-        }
+/* Entries */
+.entry {
+    margin-top: 10px;
+}
+
+.entry-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 12px;
+}
+
+.entry-head h3 {
+    margin: 0;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.org {
+    font-weight: 400;
+    color: #555555;
+}
+
+.dates,
+.location {
+    font-style: italic;
+    color: #555555;
+    font-size: 12px;
+    white-space: nowrap;
+}
+
+ul {
+    margin: 3px 0 0;
+    padding-left: 18px;
+}
+
+li {
+    margin-bottom: 4px;
+}
+
+.skills {
+    list-style: none;
+    padding-left: 0;
+}
+
+/* Print */
+@page {
+    size: A4;
+    margin: 0;
+}
+
+@media print {
+    body {
+        padding: 0;
+        background: none;
     }
 
-    
+    .a4-page {
+        box-shadow: none;
+        margin: 0;
+        page-break-after: always;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+    }
+}
